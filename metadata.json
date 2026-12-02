@@ -1,0 +1,6 @@
+{
+  "name": "CineVerse OmniStream",
+  "description": "Multi-hub streaming platform unifying Netflix, Prime, Disney+, Cinema Archive, and Turkish Originals with a dual-subtitle (TR+EN) 1080p max-bitrate player and instant source indexer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
